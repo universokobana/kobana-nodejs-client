@@ -227,4 +227,4 @@ npm run build
 
 ## License
 
-MIT
+MIT License - see [LICENSE](LICENSE) file for details.
